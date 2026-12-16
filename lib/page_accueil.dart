@@ -43,40 +43,45 @@ class PageAccueil extends StatelessWidget {
         title: const Text("Accueil"),
       ),
       body: Center(
-        child: Container(
-          width: double.infinity,
-          child: Column(
-            spacing: 20,
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              const Text("Bienvenue sur l'application !"),
-              Container(
-                width: 200,
-                height: 200,
-                decoration: BoxDecoration(   
-                  color: Colors.blue[300],
-                  border: Border.all(color: Colors.grey),
-                  ),
-                ),
-                Text(
-                  "Cette application est fonctionnelle !",
-                textAlign: TextAlign.center,
-                ),
+        child: SingleChildScrollView(
+          scrollDirection: Axis.vertical, //direction du scroll
+          child: Container(
+            width: double.infinity,
+            child: Column(
+              spacing: 20,
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                const Text("Bienvenue sur l'application !"),
                 Container(
                   width: 200,
-                  height: 200, //800 
-                  //margin: EdgeInsets.all(200),
+                  height: 200,
                   decoration: BoxDecoration(   
-                    border: Border.all(color: Colors.black),
-                    color: Colors.green.shade900,
-                    borderRadius: BorderRadius.circular(10),
+                    color: Colors.blue[300],
+                    border: Border.all(color: Colors.grey),
+                    ),
                   ),
-                ),
-                
+                  Text(
+                    "Cette application est fonctionnelle !",
+                  textAlign: TextAlign.center,
+                  ),
+                  Container(
+                    width: 200,
+                    height: 800, 
+                    margin: EdgeInsets.all(200),
+                    decoration: BoxDecoration(   
+                      border: Border.all(color: Colors.black),
+                      color: Colors.green.shade900,
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                  ),
             ]
+            ),
+        
           ),
         ),
+      
       ),
     );
+
   }
 }
